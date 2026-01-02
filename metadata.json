@@ -1,0 +1,7 @@
+{
+  "name": "Eu Coleciono",
+  "description": "Gerenciador inteligente de coleções pessoais com identificação de itens via IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
